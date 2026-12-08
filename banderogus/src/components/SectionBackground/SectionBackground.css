@@ -1,0 +1,30 @@
+.section-bg {
+  max-width: 1360px;
+  width: 100%;
+  margin: 0 auto;
+  height: 804px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Верхній блок: білий унизу ліворуч → жовтий вгорі праворуч */
+.section-bg--top {
+background: linear-gradient(
+    to top right,
+    #ffffff 0%,
+    #fff6dc 40%,
+    #ffe9a8 75%,
+    #ffe08a 100%
+  );
+}
+
+/* Нижній блок: жовтий по краях, світліший у центрі */
+.section-bg--bottom {
+  min-height: 804px;
+  background: linear-gradient(
+    to right,
+    #ffe9a8 0%,
+    #fffdf6 50%,
+    #ffe08a 100%
+  );
+}

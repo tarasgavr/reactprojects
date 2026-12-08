@@ -1,0 +1,40 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+  min-height: 804px;
+}
+
+.hero__card {
+  max-width: 560px;
+  padding: 48px 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 40px;
+}
+
+.hero__greeting {
+  margin: 0 0 40px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hero__title {
+  margin: 0 0 24px;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.hero__text {
+  margin: 0 0 32px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.hero__img {
+  max-width: 50%;
+  height: auto;
+}
+
+
